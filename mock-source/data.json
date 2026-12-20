@@ -1,0 +1,39 @@
+{
+  "name": "Corb Films (demo)",
+  "description": "Sample source that follows the MP4 Source API. Swap in your real site later.",
+  "accent": "#e8483b",
+  "rows": [
+    { "title": "New this month", "items": ["night-shift-diner", "paper-planets", "summer-vlogs"] }
+  ],
+  "titles": [
+    { "id": "backyard-odyssey", "type": "movie", "title": "Backyard Odyssey", "year": 2025, "runtime": 94, "contentRating": "PG",
+      "overview": "Two kids, one tent, and a very long night in the backyard.",
+      "genres": ["Adventure", "Comedy"], "cast": ["Sam Rivera", "Jo Park"], "directors": ["Corb"], "keywords": ["camping", "summer", "friendship"],
+      "hue": 140, "hls": true },
+    { "id": "lake-days", "type": "movie", "title": "Lake Days", "year": 2024, "runtime": 78, "contentRating": "G",
+      "overview": "A family's last summer at the lake house before it's sold.",
+      "genres": ["Drama", "Family"], "cast": ["Ana Diaz", "Sam Rivera"], "directors": ["Corb"], "keywords": ["lake", "summer", "family"],
+      "hue": 200 },
+    { "id": "night-shift-diner", "type": "movie", "title": "Night Shift Diner", "year": 2026, "runtime": 101, "contentRating": "PG-13",
+      "overview": "Something strange keeps happening at table six after midnight.",
+      "genres": ["Comedy", "Mystery"], "cast": ["Jo Park", "Lee Chen"], "directors": ["Corb"], "keywords": ["night", "diner", "mystery"],
+      "hue": 20 },
+    { "id": "the-long-drive", "type": "movie", "title": "The Long Drive", "year": 2023, "runtime": 88, "contentRating": "PG",
+      "overview": "Two old friends, one broken car, and 900 miles of highway.",
+      "genres": ["Drama", "Adventure"], "cast": ["Lee Chen", "Ana Diaz"], "directors": ["Max Hale"], "keywords": ["road trip", "friendship"],
+      "hue": 40 },
+    { "id": "paper-planets", "type": "movie", "title": "Paper Planets", "year": 2026, "runtime": 23, "contentRating": "G",
+      "overview": "A stop-motion trip through a solar system made of cardboard.",
+      "genres": ["Animation", "Science Fiction"], "cast": ["Corb"], "directors": ["Corb"], "keywords": ["space", "stop motion"],
+      "hue": 270 },
+    { "id": "summer-vlogs", "type": "series", "title": "Summer Vlogs", "year": 2026,
+      "overview": "Three weeks, one camera, no plan.",
+      "genres": ["Documentary"], "cast": ["Corb", "Sam Rivera"], "directors": ["Corb"], "keywords": ["summer", "vlog", "friendship"],
+      "hue": 90,
+      "seasons": [ { "number": 1, "title": "Season 1", "episodes": [
+        { "id": "summer-vlogs-s1e1", "number": 1, "title": "Day One", "overview": "We arrive.", "runtime": 12 },
+        { "id": "summer-vlogs-s1e2", "number": 2, "title": "The Storm", "overview": "It rains for three days.", "runtime": 14 },
+        { "id": "summer-vlogs-s1e3", "number": 3, "title": "Going Home", "overview": "Packing up.", "runtime": 11 }
+      ] } ] }
+  ]
+}
