@@ -61,3 +61,27 @@ docs/SOURCE_API.md   the spec your site implements
 mock-source/         demo source server, sample data and media script
 dev.js               local preview server
 ```
+
+## iPhone app (Xcode)
+
+`ios/MP4.xcodeproj` is a small native app that shows the live site full screen
+in a web view. It has no copy of the app's code inside it, so every push that
+updates the website also updates the iPhone app the next time it opens. No
+rebuild is needed.
+
+1. Open `ios/MP4.xcodeproj` in Xcode.
+2. Select the **MP4** target, go to **Signing & Capabilities**, and pick your Team
+   (a free Apple ID works).
+3. Plug in your iPhone, choose it as the run destination, and press Run.
+   On the phone, trust the developer under Settings → General → VPN & Device
+   Management the first time.
+
+Notes:
+- Apps signed with a free Apple ID stop opening after 7 days. Press Run in Xcode
+  again to renew. A paid developer account lasts a year.
+- Pull down at the top of the app to reload from the website.
+- Links to other apps (the Netflix, YouTube and similar tiles) open those apps.
+- If your own video site uses a different domain and you want its pages to open
+  inside the app, add it to `WKAppBoundDomains` in `ios/MP4/Info.plist` and to
+  `appHosts` in `WebViewController.swift`. Loading its catalog and videos needs
+  no change.
